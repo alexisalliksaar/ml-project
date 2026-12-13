@@ -3,3 +3,8 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .idea/
+saved_models/*
+!saved_models/*.zip
+submissions/
+!submissions/*.zip
+saved_data/features

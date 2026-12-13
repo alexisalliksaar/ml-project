@@ -1,0 +1,8 @@
+{
+  "raw_mean_auc": 0.9572142823371982,
+  "raw_std_auc": 0.0003916044131723271,
+  "features_mean_auc": 0.9588730225008362,
+  "features_std_auc": 0.0005007886815767494,
+  "use_features": true,
+  "device": "cpu"
+}
