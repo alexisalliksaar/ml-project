@@ -7,4 +7,5 @@ saved_models/*
 !saved_models/*.zip
 submissions/
 !submissions/*.zip
+!submissions/submissions.md
 saved_data/features
